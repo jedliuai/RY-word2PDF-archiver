@@ -164,3 +164,9 @@ python -m unittest discover -s tests -v
 - 在普通浏览器预览界面各状态：在 `web/` 目录运行 `python -m http.server`，打开 `index.html?demo=start`（可换成 `process`、`waiting`、`error`、`review`）。
 
 MIT License · [原项目](https://github.com/jedliuai/wps-batch-pdf-converter)
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+这个项目在我网站上的介绍：[jedliuai.com/lab/word2pdf-archiver](https://jedliuai.com/lab/word2pdf-archiver/)
